@@ -1,7 +1,4 @@
-# fx/services/__init__.py
-"""
-Services package for business logic
-"""
+# tnp/services/__init__.py
 from .auth import AuthService, EncryptionService
 from .signal_processor import SignalProcessor, SignalValidator
 from .notification import NotificationService
@@ -14,16 +11,16 @@ from .queue import QueueService
 from .monitoring import MonitoringService
 
 __all__ = [
-    'AuthService',
-    'EncryptionService',
-    'SignalProcessor',
-    'SignalValidator',
-    'NotificationService',
-    'SubscriptionService',
-    'RiskService',
-    'TradeExecutor',
-    'AnalyticsService',
-    'CacheService',
-    'QueueService',
-    'MonitoringService'
+    "AuthService",
+    "EncryptionService",
+    "SignalProcessor",
+    "SignalValidator",
+    "NotificationService",
+    "SubscriptionService",
+    "RiskService",
+    "TradeExecutor",
+    "AnalyticsService",
+    "CacheService",
+    "QueueService",
+    "MonitoringService",
 ]
